@@ -1,0 +1,15 @@
+{
+  "n": 500,
+  "accuracy": 0.494,
+  "mean_confidence": 0.9515267759561539,
+  "ece": 0.4575267759561539,
+  "brier": 0.9299589225213767,
+  "nll": 5.031055634898115,
+  "hc_wrong_rate": 0.398,
+  "hc_wrong_count": 199,
+  "mean_conf_wrong": 0.9288172379077188,
+  "hc_count": 425,
+  "hc_accuracy": 0.5317647058823529,
+  "mean_letter_mass": 0.9999442372322083,
+  "min_letter_mass": 0.9721577763557434
+}

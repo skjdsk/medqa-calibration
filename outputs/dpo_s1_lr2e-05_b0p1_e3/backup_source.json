@@ -1,0 +1,5 @@
+{
+  "download_directory": "\u5907\u4efd\u6587\u4ef6\u5939\\1129\\outputs\\dpo_bf16_lora_3epochs_seed1",
+  "best_adapter": "\u5907\u4efd\u6587\u4ef6\u5939\\1129\\outputs\\dpo_bf16_lora_3epochs_seed1\\best_adapter",
+  "weights_copied": false
+}

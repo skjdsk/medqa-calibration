@@ -1,0 +1,31 @@
+{
+  "run": "dpo_s1_lr2e-05_b0p1_e3",
+  "selected_checkpoint": {
+    "step": 416,
+    "epoch": 2.0,
+    "metrics": {
+      "n": 500,
+      "accuracy": 0.522,
+      "mean_confidence": 0.9617972139716149,
+      "ece": 0.4518798452019691,
+      "brier": 0.9150468009711419,
+      "nll": 5.459034460963701,
+      "hc_wrong_rate": 0.418,
+      "hc_wrong_count": 209,
+      "mean_conf_wrong": 0.9565404346797257,
+      "hc_count": 448,
+      "hc_accuracy": 0.5334821428571429,
+      "mean_letter_mass": 0.9999543099403382,
+      "min_letter_mass": 0.977179229259491
+    },
+    "seconds": 27.837195946000065
+  },
+  "protocol": "direct-v1; unquantized BF16; raw probabilities",
+  "expected_counts": {
+    "medqa": 1273,
+    "medmcqa": 4183,
+    "pubmedqa": 1000
+  },
+  "selection_policy": "Validation only; final reporting scores never select checkpoints or hyperparameters.",
+  "original_run_name": "dpo_bf16_lora_3epochs_seed1_lr2e-05_beta0p1_r16_a32_drop0p05_bs4_ga4_len2048_lr_compare_v1"
+}
