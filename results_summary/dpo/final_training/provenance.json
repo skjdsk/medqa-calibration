@@ -1,0 +1,191 @@
+{
+  "sources": [
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/run_manifest.json",
+      "copy": "results_summary/dpo/final_training/seed1/run_manifest.json",
+      "sha256": "6c4266216c99178d5ad627985367dabf01bad46b3ceab47f050a6b4b11f61806"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/effective_training_config.json",
+      "copy": "results_summary/dpo/final_training/seed1/effective_training_config.json",
+      "sha256": "95f981aafdc58b4a677de3cc1a62799562e7a249ad3e58e242b664512f96011e"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/training_summary.json",
+      "copy": "results_summary/dpo/final_training/seed1/training_summary.json",
+      "sha256": "c1066511ace081e3a960747362410e61d66e4456d36f2bcc4e9b014122a667f0"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/training_metrics.jsonl",
+      "copy": "results_summary/dpo/final_training/seed1/training_metrics.jsonl",
+      "sha256": "740a51844c35c898fd98687f73eef617018acc307774fe0e5f8beae4240d5ac9"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/step_times.jsonl",
+      "copy": "results_summary/dpo/final_training/seed1/step_times.jsonl",
+      "sha256": "efccfda69b586efb51d747fb955996df0f91e06612928ed34da1006b64133362"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/best_validation.json",
+      "copy": "results_summary/dpo/final_training/seed1/best_validation.json",
+      "sha256": "0bb820797bd981023e7f4644a3dce1feb771ed92198eec844e4587b29c2da392"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/validation/step_000208_metrics.json",
+      "copy": "results_summary/dpo/final_training/seed1/validation/step_000208_metrics.json",
+      "sha256": "df1bcc52769875c91487681be66c8df6cd9758c990f12467510f23480f8e9e7e"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/validation/step_000208_predictions.csv",
+      "copy": "results_summary/dpo/final_training/seed1/validation/step_000208_predictions.csv",
+      "sha256": "8243ae9641b48f519329edd74fcaa605a2e070f84fe62b73935953a451a5e70f"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/validation/step_000208_reliability.csv",
+      "copy": "results_summary/dpo/final_training/seed1/validation/step_000208_reliability.csv",
+      "sha256": "7b7e3fea85117f1f10b6513006ad07babf295ab90c05c83a0eccc77c26e569e2"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/validation/step_000416_metrics.json",
+      "copy": "results_summary/dpo/final_training/seed1/validation/step_000416_metrics.json",
+      "sha256": "a700e15bcafba7a8bb60ee0d964b5068411633bdea8c9a346c04ccad43bb89e4"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/validation/step_000416_predictions.csv",
+      "copy": "results_summary/dpo/final_training/seed1/validation/step_000416_predictions.csv",
+      "sha256": "0d5fc75590efb162b9eda9a67237200e0176a16c913daad97b53102a017e45a7"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/validation/step_000416_reliability.csv",
+      "copy": "results_summary/dpo/final_training/seed1/validation/step_000416_reliability.csv",
+      "sha256": "2a047db832ddcbbb9a64886a88974dfaa51fb934d24f48a77f1f9e27ad122428"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/validation/step_000624_metrics.json",
+      "copy": "results_summary/dpo/final_training/seed1/validation/step_000624_metrics.json",
+      "sha256": "809ab886c97482cc14bdeb1d2a8fa9ca7c013a4231b9c6f9d25260146441c7fe"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/validation/step_000624_predictions.csv",
+      "copy": "results_summary/dpo/final_training/seed1/validation/step_000624_predictions.csv",
+      "sha256": "1375a4d1e05de26c72f37d0c3cbce67637de1f369eb1bcd7c9787e3740f2fbd5"
+    },
+    {
+      "seed": 1,
+      "source": "outputs/dpo_s1_lr2e-05_b0p1_e3/validation/step_000624_reliability.csv",
+      "copy": "results_summary/dpo/final_training/seed1/validation/step_000624_reliability.csv",
+      "sha256": "49952ab2d415b9f8238ab33a89877b856ce31f417fb99d332cd785a3b1b753be"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/run_manifest.json",
+      "copy": "results_summary/dpo/final_training/seed2/run_manifest.json",
+      "sha256": "9b3bf2dbbcb2d26c1f38fb44d48c11c729966debf89f86d72c341002cc306f96"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/effective_training_config.json",
+      "copy": "results_summary/dpo/final_training/seed2/effective_training_config.json",
+      "sha256": "ecef04cf3a728cd68f0b75a51c1320140ef724f09a594a5dfd7670440f25004b"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/training_summary.json",
+      "copy": "results_summary/dpo/final_training/seed2/training_summary.json",
+      "sha256": "ee19c9b31e1a3c07becd5949fcfc8efff28f5a82711941f0567068805ef6e3ae"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/training_metrics.jsonl",
+      "copy": "results_summary/dpo/final_training/seed2/training_metrics.jsonl",
+      "sha256": "3a03dfa6f956650dbd9aaab2f94f43748f316faa61495d6044d5a2d37cf1d9dd"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/step_times.jsonl",
+      "copy": "results_summary/dpo/final_training/seed2/step_times.jsonl",
+      "sha256": "6a9fbe28326252290e34594ece2f06775f41f7c1deeec4e1bf27f0d03430c0cc"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/best_validation.json",
+      "copy": "results_summary/dpo/final_training/seed2/best_validation.json",
+      "sha256": "e729e555ec98411e188420f87dfc59cfaf6c8029a70315620e695f589df19951"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/validation/step_000208_metrics.json",
+      "copy": "results_summary/dpo/final_training/seed2/validation/step_000208_metrics.json",
+      "sha256": "84297816a05b25840baf52bea244731b5092c670ef2b6f5a94721152b751cae5"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/validation/step_000208_predictions.csv",
+      "copy": "results_summary/dpo/final_training/seed2/validation/step_000208_predictions.csv",
+      "sha256": "fc6189af02cdbdc3a7801bcaaaa959afa57646411f62113cb0515c2b97f08903"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/validation/step_000208_reliability.csv",
+      "copy": "results_summary/dpo/final_training/seed2/validation/step_000208_reliability.csv",
+      "sha256": "2543fac59fe5e3a8478a5c31528fd66d9c14b54f73dfc9525a83bbf265f5a3a8"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/validation/step_000416_metrics.json",
+      "copy": "results_summary/dpo/final_training/seed2/validation/step_000416_metrics.json",
+      "sha256": "8ce31ce8f4a68616f3e07175c62a88b3666b0df38e6ccbd0cb2d8fe113971c79"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/validation/step_000416_predictions.csv",
+      "copy": "results_summary/dpo/final_training/seed2/validation/step_000416_predictions.csv",
+      "sha256": "67a52f7483b8c903bb0800bd0ff6b568a5784c358cff2a8ced366007debe77bc"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/validation/step_000416_reliability.csv",
+      "copy": "results_summary/dpo/final_training/seed2/validation/step_000416_reliability.csv",
+      "sha256": "3496c1347e262f8061590d41442ae1f75019d5ef8b852c84e1b8fd95fa1cc68d"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/validation/step_000624_metrics.json",
+      "copy": "results_summary/dpo/final_training/seed2/validation/step_000624_metrics.json",
+      "sha256": "d448645459bfa8555a6b649f9f4eaca44123b433eb596133e4945a9d7b87b975"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/validation/step_000624_predictions.csv",
+      "copy": "results_summary/dpo/final_training/seed2/validation/step_000624_predictions.csv",
+      "sha256": "0b3a0a52942ca0d0578dc0c7a522c1f81ae0c82a61ca7af5cf0abe0bb755399d"
+    },
+    {
+      "seed": 2,
+      "source": "outputs/dpo_s2_lr2e-05_b0p1_e3/validation/step_000624_reliability.csv",
+      "copy": "results_summary/dpo/final_training/seed2/validation/step_000624_reliability.csv",
+      "sha256": "8314da1cb74e828990e3fafb30ccd7bd542a4950580f1b1c89f5cf80ebb81d57"
+    }
+  ],
+  "notes": [
+    "Copies are byte-identical to the final outputs.",
+    "No weights, optimizer checkpoints, or caches are copied.",
+    "Timing is recorded setup plus training/validation, not post-training direct evaluation.",
+    "Preference accuracy is chosen-vs-rejected ranking accuracy, not medical answer accuracy.",
+    "Training curves show logged values without smoothing."
+  ]
+}
