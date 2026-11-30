@@ -115,3 +115,74 @@ Tests cover NLL fitting, unchanged argmax, fit/evaluation overlap, protocol
 mismatches, invalid probabilities, missing options, prompt parity, final-answer
 removal, malformed/truncated generations, model-state restoration, and the
 existing training/evaluation regression checks. No pretrained training is run.
+
+
+## Final direct evaluation across methods
+
+Open `notebooks/dpo/dpo_evaluate.ipynb`. Both `RUN_FINAL_EVALUATION` and
+`BUILD_REPORT_ONLY` default to `False`. The final direct section implements the
+proposal's primary evaluation, independent of exploratory temperature scaling.
+
+The `final-direct` subcommand in `train/dpo/evaluate.py` calls the existing shared
+`eval.evaluate` scorer for the base model and the validation-selected DPO adapter.
+It covers MedQA test (1273), MedMCQA validation (4183), and PubMedQA pqa_labeled
+train (1000). Provider split names do not change their held-out reporting role.
+It reuses the existing SFT seed-42/123 and GRPO seed-1/2 direct summaries after
+checking protocol metadata. Existing SFT/GRPO code and reports are not modified.
+
+```powershell
+python -m train.dpo.evaluate final-direct --model ../Qwen2.5-3B-Instruct --adapter PATH_TO_BEST_ADAPTER --batch_size 2 --output_dir outputs/dpo_direct_final_20261123 --report_dir results_summary/direct_comparison
+```
+
+Use a Hugging Face model ID in Colab. The base weights and selected adapter must
+be available; data are loaded from the public HF datasets using the existing
+loader. The default local notebook adapter path references the retained November
+16 download instead of copying weights. The current runner is explicitly bound
+to the seed-1, epoch-1, step-208 selection; revise model labels and selection
+provenance together if adopting another final experiment.
+
+To regenerate a report from complete saved base/DPO predictions, pass
+`--report_only` and choose a new empty report directory. Partial datasets,
+validation-only MedQA results, mixed protocols, incorrect row counts, and
+inconsistent question labels are rejected. Output directories are protected
+against accidental overwrite. A failed or interrupted inference can leave
+partial raw files; archive them and use a fresh directory for a new full run.
+
+Reports include `direct_comparison.csv`, `all_direct_results.csv`,
+`method_summary.csv`, `deltas_vs_own_base.csv`, `dpo_paired_vs_base.csv`,
+`summary.json`, `provenance.json`, and local reliability diagrams. Single-seed
+standard deviations remain undefined. Paired bootstrap intervals apply to local
+base/DPO predictions, not to SFT/GRPO summaries without raw paired predictions.
+Library/hardware differences and unpinned legacy revisions are disclosed; matching
+prompt labels alone does not prove that every legacy run is numerically identical.
+
+Implementation status: code and notebook prepared. No complete final direct
+comparison was produced in this update. An interrupted evaluation's partial
+MedQA output is archived outside the main repository.
+
+The original option-only `python -m train.dpo.evaluate` interface remains available
+for MedQA direct/CoT evaluation. The same notebook contains both workflows and
+temperature scaling, with independent execution switches.
+
+## Colab learning-rate experiments in the training notebook
+
+`notebooks/dpo/dpo_train.ipynb` now includes training and three-dataset DPO direct
+evaluation in a single Colab workflow. Training uses unquantized BF16, physical
+batch size 4, gradient accumulation 4, rank 16, alpha 32, dropout 0.05, and three
+epochs. Change `LEARNING_RATE` to run another comparison; output names include
+the learning rate and fixed settings. The final two-seed configuration uses 2e-5.
+
+`RUN_DIRECT_EVALUATION=True` evaluates the current run's validation-selected
+`best_adapter` after completed training. It uses the shared `eval.evaluate`
+scorer directly, independently of the historical step-208 cross-method report.
+Predictions and selection provenance are saved in `OUTPUT/direct_eval/`, and
+metrics and reliability diagrams in `OUTPUT/direct_eval/metrics/`. Evaluation
+batch size defaults to 2 and does not change the training batch. Existing
+prediction directories cannot be overwritten. Disable this stage during
+validation-only tuning; reporting datasets must not select hyperparameters.
+
+
+Latest two-seed temperature reports are in `outputs/dpo_temperature_20261129/`.
+Use its `reproduce.py --output_dir NEW_DIRECTORY` for the November 29 results.
+The final-direct cross-method workflow above retains the earlier step-208 experiment;
+it does not automatically select the latest two-seed outputs.

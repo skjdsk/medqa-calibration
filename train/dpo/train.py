@@ -232,8 +232,13 @@ def main(argv=None):
     require(importlib.metadata.version('trl') == '1.16.0', 'Install train/dpo/requirements.txt (TRL 1.16.0 required)')
     require(torch.cuda.is_available(), 'CUDA is required for training. --check_data can run on CPU.')
     require(torch.cuda.device_count() == 1, 'Expose exactly one GPU with CUDA_VISIBLE_DEVICES')
-    bf16 = torch.cuda.is_bf16_supported() if args.compute_dtype == 'auto' else args.compute_dtype == 'bf16'
-    require(not bf16 or torch.cuda.is_bf16_supported(), 'The GPU does not support BF16')
+    native_bf16 = (torch.cuda.get_device_capability(0)[0] >= 8
+                   and torch.cuda.is_bf16_supported(including_emulation=False))
+    bf16 = native_bf16 if args.compute_dtype == 'auto' else args.compute_dtype == 'bf16'
+    require(not bf16 or native_bf16,
+            f'Native BF16 requires CUDA compute capability >= 8.0; detected '
+            f'{torch.cuda.get_device_name(0)} {torch.cuda.get_device_capability(0)}. '
+            'Select a compatible GPU such as L4 or A100; BF16 emulation is insufficient.')
     dtype = torch.bfloat16 if bf16 else torch.float16
     signature = run_signature(args, audit, model_name, tokenizer)
     checkpoint = resolve_resume(args.output_dir, args.resume, signature)
