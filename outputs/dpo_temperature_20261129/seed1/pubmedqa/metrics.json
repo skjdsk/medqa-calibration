@@ -1,0 +1,36 @@
+[
+  {
+    "variant": "raw",
+    "n": 1000,
+    "accuracy": 0.677,
+    "mean_confidence": 0.9493061025738716,
+    "ece": 0.2752609013915062,
+    "brier": 0.5932580600258763,
+    "nll": 2.599072265417844,
+    "hc_wrong_rate": 0.246,
+    "hc_wrong_count": 246,
+    "mean_conf_wrong": 0.914442007202113,
+    "hc_count": 858,
+    "hc_accuracy": 0.7132867132867133,
+    "mean_letter_mass": 0.9999999941587449,
+    "min_letter_mass": 0.9999998807907104,
+    "hc_coverage": 0.858
+  },
+  {
+    "variant": "temperature",
+    "n": 1000,
+    "accuracy": 0.677,
+    "mean_confidence": 0.5555813778918652,
+    "ece": 0.12141862210813463,
+    "brier": 0.4689599452842334,
+    "nll": 0.8210479711478591,
+    "hc_wrong_rate": 0.0,
+    "hc_wrong_count": 0,
+    "mean_conf_wrong": 0.4927519552532916,
+    "hc_count": 0,
+    "hc_accuracy": null,
+    "mean_letter_mass": 0.9999999941587449,
+    "min_letter_mass": 0.9999998807907104,
+    "hc_coverage": 0.0
+  }
+]
