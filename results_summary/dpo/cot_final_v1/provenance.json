@@ -1,0 +1,758 @@
+[
+  {
+    "model": "base_bf16",
+    "dataset": "medqa",
+    "metadata": {
+      "model_name": "base_bf16",
+      "base_model": "Qwen/Qwen2.5-3B-Instruct",
+      "adapter": null,
+      "dataset": "medqa",
+      "medqa_subset": "test",
+      "tag": "medqa4",
+      "n_items": 1273,
+      "max_model_len": 2048,
+      "prompt_version": "grpo-cot-v1",
+      "dtype": "bfloat16",
+      "max_tokens": 1024,
+      "n_samples": 8,
+      "temperature": 1.0,
+      "seed": 42,
+      "letter_token_ids": {
+        "ABCD": {
+          "A": [
+            32,
+            362
+          ],
+          "B": [
+            33,
+            425
+          ],
+          "C": [
+            34,
+            356
+          ],
+          "D": [
+            35,
+            422
+          ]
+        }
+      },
+      "python": "3.13.16",
+      "timestamp_utc": "2026-11-30T02:35:34.756106+00:00",
+      "seconds": 1785.2,
+      "torch": "2.13.0+cu130",
+      "transformers": "5.22.1",
+      "vllm": "0.27.1",
+      "gpu": "NVIDIA L4"
+    },
+    "completion": {
+      "plan": {
+        "label": "base_bf16",
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "adapter_sha256": null,
+        "selection": null,
+        "dataset": "medqa",
+        "question_limit": 0,
+        "max_tokens": 1024,
+        "max_model_len": 2048,
+        "n_samples": 8,
+        "temperature": 1.0,
+        "seed": 42,
+        "gpu_memory_utilization": 0.85,
+        "scorer_sha256": "d79e60e7d9524b3ce5f83df5c17aa9f6f367bec8cb0f265146f5c6feec61def4"
+      },
+      "files": {
+        "preds_base_bf16_medqa4_cot.csv": "1e44de351a7ab6104dc0aa16114b998630b8ec82e0172f8c19e9a61852ab3f7d",
+        "preds_base_bf16_medqa4_cot_vote8.csv": "94d601367af89d2a6ff99803d39085377b613aa53f7d7415243a7b53db35c94e",
+        "preds_base_bf16_medqa4_cot_meta.json": "b4201ecae81c0e6a4723dcffa7f6893dafbe4570f9811c4e4c6845b88f93fed7"
+      },
+      "wall_seconds": 1821.046426848
+    }
+  },
+  {
+    "model": "base_bf16",
+    "dataset": "medmcqa",
+    "metadata": {
+      "model_name": "base_bf16",
+      "base_model": "Qwen/Qwen2.5-3B-Instruct",
+      "adapter": null,
+      "dataset": "medmcqa",
+      "medqa_subset": null,
+      "tag": "medmcqa",
+      "n_items": 4183,
+      "max_model_len": 2048,
+      "prompt_version": "grpo-cot-v1",
+      "dtype": "bfloat16",
+      "max_tokens": 1024,
+      "n_samples": 8,
+      "temperature": 1.0,
+      "seed": 42,
+      "letter_token_ids": {
+        "ABCD": {
+          "A": [
+            32,
+            362
+          ],
+          "B": [
+            33,
+            425
+          ],
+          "C": [
+            34,
+            356
+          ],
+          "D": [
+            35,
+            422
+          ]
+        }
+      },
+      "python": "3.13.16",
+      "timestamp_utc": "2026-11-30T03:31:08.085717+00:00",
+      "seconds": 3313.1,
+      "torch": "2.13.0+cu130",
+      "transformers": "5.22.1",
+      "vllm": "0.27.1",
+      "gpu": "NVIDIA L4"
+    },
+    "completion": {
+      "plan": {
+        "label": "base_bf16",
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "adapter_sha256": null,
+        "selection": null,
+        "dataset": "medmcqa",
+        "question_limit": 0,
+        "max_tokens": 1024,
+        "max_model_len": 2048,
+        "n_samples": 8,
+        "temperature": 1.0,
+        "seed": 42,
+        "gpu_memory_utilization": 0.85,
+        "scorer_sha256": "d79e60e7d9524b3ce5f83df5c17aa9f6f367bec8cb0f265146f5c6feec61def4"
+      },
+      "files": {
+        "preds_base_bf16_medmcqa_cot.csv": "0d87edd1b6b56359eb53cd963ec47cda2efce5033f3b8c444e6ae945cbd6bc98",
+        "preds_base_bf16_medmcqa_cot_vote8.csv": "cf650a5169835a04ffbf3885a7b596cc28a6734fb193736e77dd1f602b295787",
+        "preds_base_bf16_medmcqa_cot_meta.json": "aea06dab565bdf02741794dda9d17c62b58fe6832ee7ccaaffa716a9865ffa08"
+      },
+      "wall_seconds": 3335.552571961
+    }
+  },
+  {
+    "model": "base_bf16",
+    "dataset": "pubmedqa",
+    "metadata": {
+      "model_name": "base_bf16",
+      "base_model": "Qwen/Qwen2.5-3B-Instruct",
+      "adapter": null,
+      "dataset": "pubmedqa",
+      "medqa_subset": null,
+      "tag": "pubmedqa",
+      "n_items": 1000,
+      "max_model_len": 2048,
+      "prompt_version": "grpo-cot-v1",
+      "dtype": "bfloat16",
+      "max_tokens": 1024,
+      "n_samples": 8,
+      "temperature": 1.0,
+      "seed": 42,
+      "letter_token_ids": {
+        "ABC": {
+          "A": [
+            32,
+            362
+          ],
+          "B": [
+            33,
+            425
+          ],
+          "C": [
+            34,
+            356
+          ]
+        }
+      },
+      "python": "3.13.16",
+      "timestamp_utc": "2026-11-30T03:50:21.402301+00:00",
+      "seconds": 1130.8,
+      "torch": "2.13.0+cu130",
+      "transformers": "5.22.1",
+      "vllm": "0.27.1",
+      "gpu": "NVIDIA L4"
+    },
+    "completion": {
+      "plan": {
+        "label": "base_bf16",
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "adapter_sha256": null,
+        "selection": null,
+        "dataset": "pubmedqa",
+        "question_limit": 0,
+        "max_tokens": 1024,
+        "max_model_len": 2048,
+        "n_samples": 8,
+        "temperature": 1.0,
+        "seed": 42,
+        "gpu_memory_utilization": 0.85,
+        "scorer_sha256": "d79e60e7d9524b3ce5f83df5c17aa9f6f367bec8cb0f265146f5c6feec61def4"
+      },
+      "files": {
+        "preds_base_bf16_pubmedqa_cot.csv": "44bf00774aab9f58e690db121e2c448f266e4dce8bda69fd298ccc1f5df3dd6a",
+        "preds_base_bf16_pubmedqa_cot_vote8.csv": "5aa33945fb65c1211599dbebe0e01d31e56ef316b7082868e6fb38e8d6a94a23",
+        "preds_base_bf16_pubmedqa_cot_meta.json": "894880242ad015688dc6bca89673319a0a23cc57e486d2fc4464dcdba5137105"
+      },
+      "wall_seconds": 1150.032194718
+    }
+  },
+  {
+    "model": "dpo_s1_step416",
+    "dataset": "medqa",
+    "metadata": {
+      "model_name": "dpo_s1_step416",
+      "base_model": "Qwen/Qwen2.5-3B-Instruct",
+      "adapter": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed1/best_adapter",
+      "dataset": "medqa",
+      "medqa_subset": "test",
+      "tag": "medqa4",
+      "n_items": 1273,
+      "max_model_len": 2048,
+      "prompt_version": "grpo-cot-v1",
+      "dtype": "bfloat16",
+      "max_tokens": 1024,
+      "n_samples": 8,
+      "temperature": 1.0,
+      "seed": 42,
+      "letter_token_ids": {
+        "ABCD": {
+          "A": [
+            32,
+            362
+          ],
+          "B": [
+            33,
+            425
+          ],
+          "C": [
+            34,
+            356
+          ],
+          "D": [
+            35,
+            422
+          ]
+        }
+      },
+      "python": "3.13.16",
+      "timestamp_utc": "2026-11-30T04:23:54.640213+00:00",
+      "seconds": 1990.4,
+      "torch": "2.13.0+cu130",
+      "transformers": "5.22.1",
+      "vllm": "0.27.1",
+      "gpu": "NVIDIA L4"
+    },
+    "completion": {
+      "plan": {
+        "label": "dpo_s1_step416",
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "adapter_sha256": "024bc0136c245523fc775c7da3fed53d012d9a79bda1371b23d2a7a99b706eaa",
+        "selection": {
+          "step": 416,
+          "epoch": 2.0,
+          "metrics": {
+            "n": 500,
+            "accuracy": 0.522,
+            "mean_confidence": 0.9617972139716149,
+            "ece": 0.4518798452019691,
+            "brier": 0.9150468009711419,
+            "nll": 5.459034460963701,
+            "hc_wrong_rate": 0.418,
+            "hc_wrong_count": 209,
+            "mean_conf_wrong": 0.9565404346797257,
+            "hc_count": 448,
+            "hc_accuracy": 0.5334821428571429,
+            "mean_letter_mass": 0.9999543099403382,
+            "min_letter_mass": 0.977179229259491
+          },
+          "seconds": 27.837195946000065
+        },
+        "dataset": "medqa",
+        "question_limit": 0,
+        "max_tokens": 1024,
+        "max_model_len": 2048,
+        "n_samples": 8,
+        "temperature": 1.0,
+        "seed": 42,
+        "gpu_memory_utilization": 0.85,
+        "scorer_sha256": "d79e60e7d9524b3ce5f83df5c17aa9f6f367bec8cb0f265146f5c6feec61def4"
+      },
+      "files": {
+        "preds_dpo_s1_step416_medqa4_cot.csv": "25273b92e15439c06c1dd436e3d0aa800debedab71f0b4c579dbf35b8e7e0d77",
+        "preds_dpo_s1_step416_medqa4_cot_vote8.csv": "cac67c5f82479790d7e5010030d1b817d209a28ba88a888196da33c41c1424fb",
+        "preds_dpo_s1_step416_medqa4_cot_meta.json": "af6fae10b9b18fda87a88a8a64604c177663b18c80570782980fca55c1686a91"
+      },
+      "wall_seconds": 2010.6084864489994
+    }
+  },
+  {
+    "direct_source": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed1/direct_eval/preds_dpo_bf16_lora_3epochs_seed1_lr2e-05_beta0p1_r16_a32_drop0p05_bs4_ga4_len2048_lr_compare_v1_best_step416_medqa4_direct.csv",
+    "sha256": "d4e8d6d5d6b7aab3e64f9c19c64b94144a261834980631821b3a515b5e1c0353"
+  },
+  {
+    "model": "dpo_s1_step416",
+    "dataset": "medmcqa",
+    "metadata": {
+      "model_name": "dpo_s1_step416",
+      "base_model": "Qwen/Qwen2.5-3B-Instruct",
+      "adapter": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed1/best_adapter",
+      "dataset": "medmcqa",
+      "medqa_subset": null,
+      "tag": "medmcqa",
+      "n_items": 4183,
+      "max_model_len": 2048,
+      "prompt_version": "grpo-cot-v1",
+      "dtype": "bfloat16",
+      "max_tokens": 1024,
+      "n_samples": 8,
+      "temperature": 1.0,
+      "seed": 42,
+      "letter_token_ids": {
+        "ABCD": {
+          "A": [
+            32,
+            362
+          ],
+          "B": [
+            33,
+            425
+          ],
+          "C": [
+            34,
+            356
+          ],
+          "D": [
+            35,
+            422
+          ]
+        }
+      },
+      "python": "3.13.16",
+      "timestamp_utc": "2026-11-30T05:29:03.713419+00:00",
+      "seconds": 3888.5,
+      "torch": "2.13.0+cu130",
+      "transformers": "5.22.1",
+      "vllm": "0.27.1",
+      "gpu": "NVIDIA L4"
+    },
+    "completion": {
+      "plan": {
+        "label": "dpo_s1_step416",
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "adapter_sha256": "024bc0136c245523fc775c7da3fed53d012d9a79bda1371b23d2a7a99b706eaa",
+        "selection": {
+          "step": 416,
+          "epoch": 2.0,
+          "metrics": {
+            "n": 500,
+            "accuracy": 0.522,
+            "mean_confidence": 0.9617972139716149,
+            "ece": 0.4518798452019691,
+            "brier": 0.9150468009711419,
+            "nll": 5.459034460963701,
+            "hc_wrong_rate": 0.418,
+            "hc_wrong_count": 209,
+            "mean_conf_wrong": 0.9565404346797257,
+            "hc_count": 448,
+            "hc_accuracy": 0.5334821428571429,
+            "mean_letter_mass": 0.9999543099403382,
+            "min_letter_mass": 0.977179229259491
+          },
+          "seconds": 27.837195946000065
+        },
+        "dataset": "medmcqa",
+        "question_limit": 0,
+        "max_tokens": 1024,
+        "max_model_len": 2048,
+        "n_samples": 8,
+        "temperature": 1.0,
+        "seed": 42,
+        "gpu_memory_utilization": 0.85,
+        "scorer_sha256": "d79e60e7d9524b3ce5f83df5c17aa9f6f367bec8cb0f265146f5c6feec61def4"
+      },
+      "files": {
+        "preds_dpo_s1_step416_medmcqa_cot.csv": "3c309f8cef3ddb96afb6b1501f57ffa705948224286968d2d8796c1c0a3980bf",
+        "preds_dpo_s1_step416_medmcqa_cot_vote8.csv": "4f8d1afcff2841a65f451620d64dfb71b31a67068e127dc1d5739cc407782a91",
+        "preds_dpo_s1_step416_medmcqa_cot_meta.json": "358f841136a3e544270e1983776e262b2dfaedbbe8b9321a2d877079e895db5e"
+      },
+      "wall_seconds": 3911.8223700910003
+    }
+  },
+  {
+    "direct_source": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed1/direct_eval/preds_dpo_bf16_lora_3epochs_seed1_lr2e-05_beta0p1_r16_a32_drop0p05_bs4_ga4_len2048_lr_compare_v1_best_step416_medmcqa_direct.csv",
+    "sha256": "89207c3f55f020f83bf4b6d2424639453e16523a0de2ff448078b857b1f6b0e7"
+  },
+  {
+    "model": "dpo_s1_step416",
+    "dataset": "pubmedqa",
+    "metadata": {
+      "model_name": "dpo_s1_step416",
+      "base_model": "Qwen/Qwen2.5-3B-Instruct",
+      "adapter": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed1/best_adapter",
+      "dataset": "pubmedqa",
+      "medqa_subset": null,
+      "tag": "pubmedqa",
+      "n_items": 1000,
+      "max_model_len": 2048,
+      "prompt_version": "grpo-cot-v1",
+      "dtype": "bfloat16",
+      "max_tokens": 1024,
+      "n_samples": 8,
+      "temperature": 1.0,
+      "seed": 42,
+      "letter_token_ids": {
+        "ABC": {
+          "A": [
+            32,
+            362
+          ],
+          "B": [
+            33,
+            425
+          ],
+          "C": [
+            34,
+            356
+          ]
+        }
+      },
+      "python": "3.13.16",
+      "timestamp_utc": "2026-11-30T05:51:52.787375+00:00",
+      "seconds": 1345.7,
+      "torch": "2.13.0+cu130",
+      "transformers": "5.22.1",
+      "vllm": "0.27.1",
+      "gpu": "NVIDIA L4"
+    },
+    "completion": {
+      "plan": {
+        "label": "dpo_s1_step416",
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "adapter_sha256": "024bc0136c245523fc775c7da3fed53d012d9a79bda1371b23d2a7a99b706eaa",
+        "selection": {
+          "step": 416,
+          "epoch": 2.0,
+          "metrics": {
+            "n": 500,
+            "accuracy": 0.522,
+            "mean_confidence": 0.9617972139716149,
+            "ece": 0.4518798452019691,
+            "brier": 0.9150468009711419,
+            "nll": 5.459034460963701,
+            "hc_wrong_rate": 0.418,
+            "hc_wrong_count": 209,
+            "mean_conf_wrong": 0.9565404346797257,
+            "hc_count": 448,
+            "hc_accuracy": 0.5334821428571429,
+            "mean_letter_mass": 0.9999543099403382,
+            "min_letter_mass": 0.977179229259491
+          },
+          "seconds": 27.837195946000065
+        },
+        "dataset": "pubmedqa",
+        "question_limit": 0,
+        "max_tokens": 1024,
+        "max_model_len": 2048,
+        "n_samples": 8,
+        "temperature": 1.0,
+        "seed": 42,
+        "gpu_memory_utilization": 0.85,
+        "scorer_sha256": "d79e60e7d9524b3ce5f83df5c17aa9f6f367bec8cb0f265146f5c6feec61def4"
+      },
+      "files": {
+        "preds_dpo_s1_step416_pubmedqa_cot.csv": "d184c84aa6557d1c297bdc7811febf4495e2de6aedfa8bbba34db6f99f49f1bd",
+        "preds_dpo_s1_step416_pubmedqa_cot_vote8.csv": "6c87216b4be320b1f67c068edd013ed486560aa8a4d89188afaec1a72ce50021",
+        "preds_dpo_s1_step416_pubmedqa_cot_meta.json": "82cf0cb47f2976284c1880371890f6c0cb830cae9b95f00de1e3d5cd825a0ccd"
+      },
+      "wall_seconds": 1365.503634652001
+    }
+  },
+  {
+    "direct_source": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed1/direct_eval/preds_dpo_bf16_lora_3epochs_seed1_lr2e-05_beta0p1_r16_a32_drop0p05_bs4_ga4_len2048_lr_compare_v1_best_step416_pubmedqa_direct.csv",
+    "sha256": "ed3d4f362a78360326a6181fceec1f3fbb18493731abe181ce4ba4149e02eff8"
+  },
+  {
+    "model": "dpo_s2_step624",
+    "dataset": "medqa",
+    "metadata": {
+      "model_name": "dpo_s2_step624",
+      "base_model": "Qwen/Qwen2.5-3B-Instruct",
+      "adapter": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed2/best_adapter",
+      "dataset": "medqa",
+      "medqa_subset": "test",
+      "tag": "medqa4",
+      "n_items": 1273,
+      "max_model_len": 2048,
+      "prompt_version": "grpo-cot-v1",
+      "dtype": "bfloat16",
+      "max_tokens": 1024,
+      "n_samples": 8,
+      "temperature": 1.0,
+      "seed": 42,
+      "letter_token_ids": {
+        "ABCD": {
+          "A": [
+            32,
+            362
+          ],
+          "B": [
+            33,
+            425
+          ],
+          "C": [
+            34,
+            356
+          ],
+          "D": [
+            35,
+            422
+          ]
+        }
+      },
+      "python": "3.13.16",
+      "timestamp_utc": "2026-11-30T06:23:03.573118+00:00",
+      "seconds": 1844.3,
+      "torch": "2.13.0+cu130",
+      "transformers": "5.22.1",
+      "vllm": "0.27.1",
+      "gpu": "NVIDIA L4"
+    },
+    "completion": {
+      "plan": {
+        "label": "dpo_s2_step624",
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "adapter_sha256": "fe45f9ac2e3628dc9fd111d34ba72ad651dedc65d12d0cf6a5f3ec52dacf1606",
+        "selection": {
+          "step": 624,
+          "epoch": 3.0,
+          "metrics": {
+            "n": 500,
+            "accuracy": 0.518,
+            "mean_confidence": 0.9649293213486672,
+            "ece": 0.4469324063658714,
+            "brier": 0.9129915819181279,
+            "nll": 5.7602651198168715,
+            "hc_wrong_rate": 0.414,
+            "hc_wrong_count": 207,
+            "mean_conf_wrong": 0.9524841124338728,
+            "hc_count": 447,
+            "hc_accuracy": 0.5369127516778524,
+            "mean_letter_mass": 0.9999676177501678,
+            "min_letter_mass": 0.9838178157806396
+          },
+          "seconds": 28.242425552001805
+        },
+        "dataset": "medqa",
+        "question_limit": 0,
+        "max_tokens": 1024,
+        "max_model_len": 2048,
+        "n_samples": 8,
+        "temperature": 1.0,
+        "seed": 42,
+        "gpu_memory_utilization": 0.85,
+        "scorer_sha256": "d79e60e7d9524b3ce5f83df5c17aa9f6f367bec8cb0f265146f5c6feec61def4"
+      },
+      "files": {
+        "preds_dpo_s2_step624_medqa4_cot.csv": "74de2b9a005c43f1eca488b11376fa78cea32f4eadd9056f38b6faee1abef854",
+        "preds_dpo_s2_step624_medqa4_cot_vote8.csv": "dd66ad89bfe7a7f923abe60b1853cd9413b040a0373b5574f44540bc64306dfb",
+        "preds_dpo_s2_step624_medqa4_cot_meta.json": "7776cdab8d62ae7915cb5ea599494defd1f4a8bb07f4cde4e9b1b9cbe4615036"
+      },
+      "wall_seconds": 1864.775286234999
+    }
+  },
+  {
+    "direct_source": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed2/direct_eval/preds_dpo_bf16_lora_3epochs_seed2_lr2e-05_beta0p1_r16_a32_drop0p05_bs4_ga4_len2048_lr_compare_v1_best_step624_medqa4_direct.csv",
+    "sha256": "f3dcbbec457f9f4f43204d5fc885e56c4ec1be4eac074e9c83a0d5ca84d9fde7"
+  },
+  {
+    "model": "dpo_s2_step624",
+    "dataset": "medmcqa",
+    "metadata": {
+      "model_name": "dpo_s2_step624",
+      "base_model": "Qwen/Qwen2.5-3B-Instruct",
+      "adapter": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed2/best_adapter",
+      "dataset": "medmcqa",
+      "medqa_subset": null,
+      "tag": "medmcqa",
+      "n_items": 4183,
+      "max_model_len": 2048,
+      "prompt_version": "grpo-cot-v1",
+      "dtype": "bfloat16",
+      "max_tokens": 1024,
+      "n_samples": 8,
+      "temperature": 1.0,
+      "seed": 42,
+      "letter_token_ids": {
+        "ABCD": {
+          "A": [
+            32,
+            362
+          ],
+          "B": [
+            33,
+            425
+          ],
+          "C": [
+            34,
+            356
+          ],
+          "D": [
+            35,
+            422
+          ]
+        }
+      },
+      "python": "3.13.16",
+      "timestamp_utc": "2026-11-30T07:26:19.726444+00:00",
+      "seconds": 3776.0,
+      "torch": "2.13.0+cu130",
+      "transformers": "5.22.1",
+      "vllm": "0.27.1",
+      "gpu": "NVIDIA L4"
+    },
+    "completion": {
+      "plan": {
+        "label": "dpo_s2_step624",
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "adapter_sha256": "fe45f9ac2e3628dc9fd111d34ba72ad651dedc65d12d0cf6a5f3ec52dacf1606",
+        "selection": {
+          "step": 624,
+          "epoch": 3.0,
+          "metrics": {
+            "n": 500,
+            "accuracy": 0.518,
+            "mean_confidence": 0.9649293213486672,
+            "ece": 0.4469324063658714,
+            "brier": 0.9129915819181279,
+            "nll": 5.7602651198168715,
+            "hc_wrong_rate": 0.414,
+            "hc_wrong_count": 207,
+            "mean_conf_wrong": 0.9524841124338728,
+            "hc_count": 447,
+            "hc_accuracy": 0.5369127516778524,
+            "mean_letter_mass": 0.9999676177501678,
+            "min_letter_mass": 0.9838178157806396
+          },
+          "seconds": 28.242425552001805
+        },
+        "dataset": "medmcqa",
+        "question_limit": 0,
+        "max_tokens": 1024,
+        "max_model_len": 2048,
+        "n_samples": 8,
+        "temperature": 1.0,
+        "seed": 42,
+        "gpu_memory_utilization": 0.85,
+        "scorer_sha256": "d79e60e7d9524b3ce5f83df5c17aa9f6f367bec8cb0f265146f5c6feec61def4"
+      },
+      "files": {
+        "preds_dpo_s2_step624_medmcqa_cot.csv": "da07519604d296962955272d931563e7b90c578c5b5b6e12f8a566fefc8f9a23",
+        "preds_dpo_s2_step624_medmcqa_cot_vote8.csv": "369fbf1c88c7d93804af579ccf45edeee46bb8c32e8112b67738ec3316ed0ddb",
+        "preds_dpo_s2_step624_medmcqa_cot_meta.json": "5ba614fe769f43acff74d556cf13d9309521ac279df1c44b7a0b451cb808657d"
+      },
+      "wall_seconds": 3799.3098791310003
+    }
+  },
+  {
+    "direct_source": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed2/direct_eval/preds_dpo_bf16_lora_3epochs_seed2_lr2e-05_beta0p1_r16_a32_drop0p05_bs4_ga4_len2048_lr_compare_v1_best_step624_medmcqa_direct.csv",
+    "sha256": "52d70fa75aea4ccb12412a8fba17d0ede236912e9c4340ee80c53d0ea76e7b5e"
+  },
+  {
+    "model": "dpo_s2_step624",
+    "dataset": "pubmedqa",
+    "metadata": {
+      "model_name": "dpo_s2_step624",
+      "base_model": "Qwen/Qwen2.5-3B-Instruct",
+      "adapter": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed2/best_adapter",
+      "dataset": "pubmedqa",
+      "medqa_subset": null,
+      "tag": "pubmedqa",
+      "n_items": 1000,
+      "max_model_len": 2048,
+      "prompt_version": "grpo-cot-v1",
+      "dtype": "bfloat16",
+      "max_tokens": 1024,
+      "n_samples": 8,
+      "temperature": 1.0,
+      "seed": 42,
+      "letter_token_ids": {
+        "ABC": {
+          "A": [
+            32,
+            362
+          ],
+          "B": [
+            33,
+            425
+          ],
+          "C": [
+            34,
+            356
+          ]
+        }
+      },
+      "python": "3.13.16",
+      "timestamp_utc": "2026-11-30T07:48:35.945265+00:00",
+      "seconds": 1312.8,
+      "torch": "2.13.0+cu130",
+      "transformers": "5.22.1",
+      "vllm": "0.27.1",
+      "gpu": "NVIDIA L4"
+    },
+    "completion": {
+      "plan": {
+        "label": "dpo_s2_step624",
+        "model": "Qwen/Qwen2.5-3B-Instruct",
+        "adapter_sha256": "fe45f9ac2e3628dc9fd111d34ba72ad651dedc65d12d0cf6a5f3ec52dacf1606",
+        "selection": {
+          "step": 624,
+          "epoch": 3.0,
+          "metrics": {
+            "n": 500,
+            "accuracy": 0.518,
+            "mean_confidence": 0.9649293213486672,
+            "ece": 0.4469324063658714,
+            "brier": 0.9129915819181279,
+            "nll": 5.7602651198168715,
+            "hc_wrong_rate": 0.414,
+            "hc_wrong_count": 207,
+            "mean_conf_wrong": 0.9524841124338728,
+            "hc_count": 447,
+            "hc_accuracy": 0.5369127516778524,
+            "mean_letter_mass": 0.9999676177501678,
+            "min_letter_mass": 0.9838178157806396
+          },
+          "seconds": 28.242425552001805
+        },
+        "dataset": "pubmedqa",
+        "question_limit": 0,
+        "max_tokens": 1024,
+        "max_model_len": 2048,
+        "n_samples": 8,
+        "temperature": 1.0,
+        "seed": 42,
+        "gpu_memory_utilization": 0.85,
+        "scorer_sha256": "d79e60e7d9524b3ce5f83df5c17aa9f6f367bec8cb0f265146f5c6feec61def4"
+      },
+      "files": {
+        "preds_dpo_s2_step624_pubmedqa_cot.csv": "9e810eedd67a5fa80b73757600f41354b034143a8bb427d2c738feb7865bdc22",
+        "preds_dpo_s2_step624_pubmedqa_cot_vote8.csv": "bbb3dc803f6e1a8f068a4e974fd222d7fac03b8b7408fc664caa3ff3cf7b1fd2",
+        "preds_dpo_s2_step624_pubmedqa_cot_meta.json": "9bfc0061eebf36e621356eadc19c42911c48efbc302c9ed57af4a583f25ec3a6"
+      },
+      "wall_seconds": 1332.6081369879976
+    }
+  },
+  {
+    "direct_source": "/content/drive/MyDrive/medqa-calibration/outputs/dpo_bf16_lora_3epochs_seed2/direct_eval/preds_dpo_bf16_lora_3epochs_seed2_lr2e-05_beta0p1_r16_a32_drop0p05_bs4_ga4_len2048_lr_compare_v1_best_step624_pubmedqa_direct.csv",
+    "sha256": "1224c0ed52abfc9c6b29644fd74afe3bd16c4f86a1d03cb064ef71873e09437e"
+  }
+]
