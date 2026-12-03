@@ -1,0 +1,7 @@
+dataset,model,n,hc_wrong_count,hc_wrong_rate,format_failures
+medqa,sft_seed42,1273,563,0.4422623723487824,2
+medqa,sft_seed123,1273,544,0.42733699921445406,4
+medmcqa,sft_seed42,4183,2022,0.48338513028926605,29
+medmcqa,sft_seed123,4183,1976,0.47238823810662206,30
+pubmedqa,sft_seed42,1000,280,0.28,0
+pubmedqa,sft_seed123,1000,276,0.276,0

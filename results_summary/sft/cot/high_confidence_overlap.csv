@@ -1,0 +1,4 @@
+dataset,n,both_high_confidence_wrong,either_high_confidence_wrong
+medqa,1273,403,704
+medmcqa,4183,1601,2397
+pubmedqa,1000,203,353
